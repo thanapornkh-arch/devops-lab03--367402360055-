@@ -12,3 +12,7 @@ def divide(a, b):
         raise ValueError("ห้ามหารด้วยศูนย์")
     return a / b
 
+def power(a, b):
+    return a ** b
+
+
