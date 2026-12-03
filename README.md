@@ -1,4 +1,3 @@
-# DevOps Lab 03 - Simple Calculator 
+# DevOps Lab 03 - Python Calculator 
 รันเทสต์ด้วยคำสั่ง: python -m unittest -v
-ผู้จัดทำ: <ชื่อนักศึกษา>
-ผู้จัดทำ: ธพนร คงเอียด
+ผู้จัดทำ: <ธนพร>
