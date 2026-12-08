@@ -87,12 +87,28 @@ Git ไม่สามารถรวมให้เองได้ เพรา
 
 
 \## Q6.1 ผล git log --oneline --graph --all --decorate
-
-
-
+* 40d1c08 (HEAD -> main) docs: เพิ่มคำตอบ Lab 03
+*   322a2e3 (origin/main, origin/HEAD) Merge branch 'main' of https://github.com/thanapornkh-arch/devops-lab03--367402360055-
+|\
+| * 39d3594 feat: เพิ่มฟังก์ชัน power (จากเครื่อง B)
+* | 8441822 docs: ระบุเวอร์ชันล่าสุดใน README (จากเครื่อง A)
+|/
+* 8065d28 (tag: v1.1.0) test: verify calculator unit tests
+* 31e90a7 docs: เปลี่ยนชื่อเป็น Python Calculator
+* 1570498 docs: เปลี่ยนชื่อเป็น Simple Calculator
+*   3e4ade7 Merge branch 'feature/divide'
+|\
+| * efca9d2 feat: เพิ่มฟังก์ชัน divide
+* | ea83325 docs: เพิ่มชื่อผู้จัดทำ
+|/
+* 80c8466 feat: เพิ่มฟังก์ชัน multiply พร้อมเทสต์
+* 697e9f0 Revert "refactor: ปรับปรุง subtract"
+* 7c96bea refactor: ปรับปรุง subtract
+* 4d02639 (tag: v1.0.0) docs: เพิ่มวิธีรันเทสต์ใน README
+* 7e47854 test: เพิ่ม unit test และ .gitignore
+* cdab3fa feat: เพิ่มฟังก์ชัน add และ subtract
 
 
 \## Q6.2
 
 GitHub Actions จะตรวจพบข้อผิดพลาดหลังจาก Push โค้ดขึ้น GitHub และทีมสามารถตรวจสอบผู้ที่ Commit ได้จากชื่อและอีเมลในประวัติ Commit (git log)
-
